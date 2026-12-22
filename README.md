@@ -8,7 +8,7 @@ We create games and tools with a focus on ambitious worlds, hands-on experimenta
 
 ### [KROX Engine](https://kroxenstudios.github.io/KROXEngine/)
 
-![KROX Engine](https://github.com/KroxenStudios/KROXEngine/blob/main/docs/images/KROX-transparent.png)
+![KROX Engine](https://github.com/KroxenStudios/KROXEngine/blob/main/docs/images/KROX-transparent-alt.png)
 
 Our in-house graphics and game engine, currently in development. KROX is designed with large environments and a developer-friendly workflow in mind.
 
