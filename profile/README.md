@@ -1,6 +1,8 @@
 ![KroxenStudios](https://github.com/KroxenStudios/.github/blob/main/images/kroxenstudios-readme-alt.png)
 
-**Independent game studio from Germany.** We build games, and the engine and tools underneath them. Mostly from the ground up (sometimes because nothing fitting exists, sometimes because we want to know how it works).
+**Independent game studio from Germany.** 
+
+We build games, and the engine and tools underneath them. Mostly from the ground up (sometimes because nothing fitting exists, sometimes because we want to know how it works and make it better).
 
 In our engine you can click something and see what is behind it. This page works roughly the same way: every project has a short readout, the rest unfolds.
 
