@@ -1,4 +1,4 @@
-![KroxenStudios](https://github.com/KroxenStudios/.github/blob/main/images/kroxenstudios-readme.png)
+![KroxenStudios](https://github.com/KroxenStudios/.github/blob/main/images/kroxenstudios-readme-alt.png)
 
 **Independent game studio from Germany**
 
