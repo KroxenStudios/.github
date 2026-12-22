@@ -6,15 +6,19 @@ We create games and tools with a focus on ambitious worlds, hands-on experimenta
 
 ## Projects
 
-### [Junkwing](https://kroxenstudios.github.io/jwing)
-
-A browser-based sandbox game where you build, drive, and fly your own vehicles. Create contraptions from individual parts, explore a shared world, and play with others.
-
 ### [KROX Engine](https://kroxenstudios.github.io/KROXEngine/)
 
 ![KROX Engine](https://github.com/KroxenStudios/KROXEngine/blob/main/docs/images/KROX-transparent.png)
 
 Our in-house graphics and game engine, currently in development. KROX is designed with large environments and a developer-friendly workflow in mind.
+
+### [Junkwing](https://kroxenstudios.github.io/jwing)
+
+A browser-based sandbox game where you build, drive, and fly your own vehicles. Create vehicles from individual parts, play with others in a shared world.
+
+### [Stepped On](https://kroxenstudios.github.io/stepped-on)
+
+An online 2D platformer game
 
 ### [KroxAI](https://kroxenstudios.github.io/KroxAI)
 
