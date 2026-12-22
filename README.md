@@ -26,6 +26,5 @@ AI project.
 
 ## Find us
 
-- [GitHub](https://github.com/KroxenStudios)
 - [YouTube](https://www.youtube.com/@KroxenStudios)
 - [Website](https://kroxenstudios.github.io/about/)
