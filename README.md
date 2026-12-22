@@ -17,7 +17,9 @@ Our in-house graphics and game engine, currently in development. KROX is designe
 A browser-based sandbox game where you build, drive, and fly your own vehicles. Create vehicles from individual parts, play with others in a shared world.
 
 ### [Stepped On](https://kroxenstudios.github.io/stepped-on)
+
 ![Stepped On](https://github.com/KroxenStudios/.github/blob/main/images/steppedon.png)
+
 An online 2D platformer game
 
 ### [KroxAI](https://kroxenstudios.github.io/KroxAI)
