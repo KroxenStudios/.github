@@ -1,5 +1,3 @@
-# KroxenStudios
-
 ![KroxenStudios](https://github.com/KroxenStudios/.github/blob/main/images/kroxenstudios.png)
 
 **Independent game studio from Germany**
