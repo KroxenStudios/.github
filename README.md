@@ -12,7 +12,7 @@ A browser-based sandbox game where you build, drive, and fly your own vehicles. 
 
 ### [KROX Engine](https://kroxenstudios.github.io/KROXEngine/)
 
-![KROX Engine](https://github.com/KroxenStudios/KROXEngine/blob/main/docs/images/KROX.png)
+![KROX Engine](https://github.com/KroxenStudios/KROXEngine/blob/main/docs/images/KROX-transparent.png)
 
 Our in-house graphics and game engine, currently in development. KROX is designed with large environments and a developer-friendly workflow in mind.
 
